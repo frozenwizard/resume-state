@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Maintenance
+
+* README: installing from the Home Assistant Marketplace
+
 ## v1.0.0 (02-11-2026)
 
 ### Changes

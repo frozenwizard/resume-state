@@ -27,4 +27,4 @@ larger changes, consider opening an issue first so we can talk it through.
    `git tag vX.Y.Z <merge commit> && git push origin vX.Y.Z`. Tag that commit rather than the tip of `main`: any later
    merge, such as an auto-merged Dependabot PR, bumps the manifest version, and the release requires it to match the
    tag. The release workflow checks the tag and the changelog, runs the checks, and publishes the GitHub release with
-   that section as its notes. HACS offers it to users from there.
+   that section as its notes. The Home Assistant Marketplace offers it to users from there.

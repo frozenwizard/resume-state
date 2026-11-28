@@ -1,6 +1,6 @@
 # Resume State
 
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home_Assistant-Marketplace-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 
 A Home Assistant integration that snapshots the state of your chosen entities at a moment in time and
 restores them to that snapshot later.
@@ -62,15 +62,14 @@ data:
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (recommended)
 
-Resume State is in the HACS default store.
+Resume State is in the Home Assistant Marketplace.
 
-[![Open your Home Assistant instance and open the Resume State repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=frozenwizard&repository=resume-state&category=integration)
+[![Open your Home Assistant instance and open the Resume State repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=frozenwizard&repository=resume-state&category=integration)
 
-1. In HACS, search for **Resume State** and open it (or use the button above).
-2. Select **Download**.
-3. Restart Home Assistant.
+1. Go to **Settings → Marketplace**, search for **Resume State** and open it (or use the button above).
+2. Select **Install**. Setup starts right away, with no restart needed. Updates still need a restart.
 
 ### Manual
 
@@ -80,9 +79,10 @@ Resume State is in the HACS default store.
 
 ## Configuration
 
-Resume State is set up entirely through the UI: go to **Settings → Devices & Services → Add Integration**
-and search for **Resume State**. Pick the entities to snapshot and, optionally, a throttle (milliseconds to
-wait between restoring each entity). Only one instance can be configured.
+Resume State is set up entirely through the UI. Installing it from the Marketplace opens setup for you; otherwise,
+go to **Settings → Devices & Services → Add Integration** and search for **Resume State**. Pick the entities to
+snapshot and, optionally, a throttle (milliseconds to wait between restoring each entity). Only one instance can be
+configured.
 
 To change the entities or throttle later, open the integration and press **Configure**.
 
