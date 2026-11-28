@@ -3,3 +3,8 @@
 MD013:
   # Number of characters
   line_length: 120
+
+# MD024/no-duplicate-heading - Multiple headings with the same content
+MD024:
+  # Each CHANGELOG release repeats the same section headings
+  siblings_only: true
